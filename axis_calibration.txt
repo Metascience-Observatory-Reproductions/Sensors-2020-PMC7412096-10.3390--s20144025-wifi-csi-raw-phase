@@ -1,0 +1,4 @@
+y_rad_per_pt -0.07107321
+y_rad_at_0pt 12.34989339
+x_index_per_pt 5.50171725
+x_index_at_0pt -1720.66363467
